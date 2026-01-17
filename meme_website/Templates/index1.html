@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meme Generator</title>
+  <link rel="stylesheet" href="static/new.css">
+</head>
+<body>
+    <header class="header"><h1>WELCOME MR {{result['name']}} TO THE MEME WEBSITE</h1></header>
+    
+  <div class="container">
+    <h1>Meme Generator</h1>
+    <div class="meme">
+      <img id="memeImage" src="{{image}}" alt="Meme">
+    </div>
+    <a href="{{ url_for('fun1') }}"><button id="refreshButton">Refresh Meme</button></a>
+  </div>
+
+</body>
+</html>
